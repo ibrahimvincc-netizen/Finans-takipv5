@@ -1,0 +1,1 @@
+PWA sürümü. ZIP dosyasını bir HTTPS web hosting hizmetine yükleyin. iPhone'da Safari ile açın: Paylaş > Ana Ekrana Ekle.
